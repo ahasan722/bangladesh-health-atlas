@@ -1,0 +1,33 @@
+{
+    "dataRoles": [
+        { "displayName": "Location PCODE", "name": "location", "kind": "Grouping" },
+        { "displayName": "Values (1 = choropleth, 2+ = glyphs)", "name": "value", "kind": "Measure" }
+    ],
+    "objects": {
+        "choropleth": {
+            "properties": {
+                "showChoropleth": { "type": { "bool": true } },
+                "showGlyphs": { "type": { "bool": true } },
+                "showDistrictBorders": { "type": { "bool": true } },
+                "showLabels": { "type": { "bool": true } },
+                "lowColor":   { "type": { "fill": { "solid": { "color": true } } } },
+                "highColor":  { "type": { "fill": { "solid": { "color": true } } } },
+                "noDataColor":{ "type": { "fill": { "solid": { "color": true } } } },
+                "borderColor":{ "type": { "fill": { "solid": { "color": true } } } }
+            }
+        }
+    },
+    "dataViewMappings": [
+        {
+            "categorical": {
+                "categories": {
+                    "for": { "in": "location" },
+                    "dataReductionAlgorithm": { "top": { "count": 1000 } }
+                },
+                "values": { "for": { "in": "value" } }
+            }
+        }
+    ],
+    "supportsHighlight": true,
+    "privileges": []
+}

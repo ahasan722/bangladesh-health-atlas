@@ -1,0 +1,26 @@
+{
+  "visual": {
+    "name": "bangladeshChoropleth",
+    "displayName": "Bangladesh Multilayer Map",
+    "guid": "bangladeshChoropleth5A3872F2FB3F428A88F3988D6D694D44",
+    "visualClassName": "Visual",
+    "version": "1.0.0.0",
+    "description": "Multi-layer Bangladesh map: choropleth + per-area indicator glyphs + district/upazila drill. Bind a PCODE and one or more values; geometry built in. MIT.",
+    "supportUrl": "https://github.com/your-handle/bangladesh-health-atlas",
+    "gitHubUrl": "https://github.com/your-handle/bangladesh-health-atlas"
+  },
+  "apiVersion": "5.3.0",
+  "author": {
+    "name": "[ Your Name ]",
+    "email": "you@example.com"
+  },
+  "assets": {
+    "icon": "assets/icon.png"
+  },
+  "externalJS": null,
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json",
+  "dependencies": null,
+  "stringResources": [],
+  "version": "1.0.0.0"
+}
